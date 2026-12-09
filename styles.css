@@ -3,3 +3,61 @@
     padding: 0;
     box-sizing: border-box;
 }
+
+h1{
+    margin: 21px auto;
+    text-align: center;
+}
+
+.container{
+    text-align: center;
+    margin: 36px;
+}
+
+.board{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    border: 1px solid black;
+    background-color: lightblue;
+    width: 300px;
+    height: 300px;
+    margin: 20px auto;
+    gap: 2px;
+    padding: 2px;
+}
+
+.cell{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  font-size: 24px;
+  border: 1px solid grey;
+  cursor: pointer;
+}
+
+input{
+    padding: 2px 4px;
+}
+
+.player-settings{
+    display: grid;
+    grid-template-columns: repeat(2,min-content);
+    justify-content: center;
+    gap: 12px;
+    white-space: nowrap;
+    align-items: center;
+    margin-bottom: 14px;
+}
+
+.btn {
+    border: none;
+    border-radius: 4px;
+    padding: 4px 28px;
+    background-color: lightblue;
+    width: min-content;
+    white-space: nowrap;
+    cursor: pointer;
+    margin-bottom: 24px;
+}
